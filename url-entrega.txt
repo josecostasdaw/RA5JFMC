@@ -1,5 +1,5 @@
 Completar antes de entregar:
 
-URL GitHub:
+URL GitHub: https://github.com/josecostasdaw/RA5JFMC
 
-URL Netlify:
+URL Netlify: http://ra5jfmc.netlify.app
